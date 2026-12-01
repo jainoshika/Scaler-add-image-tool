@@ -5,8 +5,7 @@ Uploading 20 screenshots for cue cards through the `public-asset` tool is time-c
 1. **Bulk upload:** Upload multiple images at once and get all their `public-asset` links together.
 2. **Direct extraction:** Upload `.docx` or `.ipynb` files, automatically extract all embedded images, upload them, and generate the public-asset links.
 
-<img width="1917" height="598" alt="image" src="https://github.com/user-attachments/assets/518e1a7f-7ac5-4f88-97ff-f221864649e8" />
-
+<img width="1917" height="528" alt="image" src="https://github.com/user-attachments/assets/4269fb91-cd0e-49ff-b20b-74b7fc244979" />
 
 ## Requirements
 - Chrome or Brave on desktop
